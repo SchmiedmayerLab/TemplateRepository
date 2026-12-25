@@ -26,7 +26,7 @@ matters.
 | Path | Purpose |
 |---|---|
 | `.github/workflows/repository-standards.yml` | calls the shared checker: REUSE, Markdown links, and the repository surface |
-| `.github/dependabot.yml` | weekly GitHub Actions updates; add your language's ecosystem alongside |
+| `.github/dependabot.yml` | monthly GitHub Actions updates; add your language's ecosystem alongside |
 | `.gitignore` | carries an SPDX header, like every other file here |
 | `CITATION.cff` | citation metadata; Zenodo reads this at archive time |
 | `CONTRIBUTORS.md` | project authors referenced by the SPDX headers |

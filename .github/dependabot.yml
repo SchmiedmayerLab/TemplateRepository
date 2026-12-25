@@ -7,7 +7,12 @@
 #
 
 # GitHub Actions is the one ecosystem every repository has. Add the ecosystem for this project's
-# language to the same group so all updates arrive in one weekly pull request.
+# language to the same group so all updates arrive in one weekly pull request, and list every folder
+# that has a manifest.
+#
+# The cooldown holds back version updates until a release is seven days old. It does not delay
+# security updates. Give every entry the same `default-days`; only GitHub Actions needs the exclusion,
+# for the organization's own workflows and actions.
 
 version: 2
 multi-ecosystem-groups:
@@ -19,3 +24,6 @@ updates:
     directory: "/"
     patterns: ["*"]
     multi-ecosystem-group: "weekly-dependencies"
+    cooldown:
+      default-days: 7
+      exclude: ["SchmiedmayerLab/*"]
